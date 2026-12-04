@@ -1,0 +1,18 @@
+# 游戏数据、补丁、自己生成的安装包（有版权，且体积巨大）—— 永远不要提交
+out/*
+*.rgdata2
+*.rgss3a
+*.rgss2a
+*.rgssad
+*.apk
+
+# 下载的工具和自己的签名钥匙（工具可以按 README 里的地址重新下载，钥匙自己生成）
+dl/
+tmp/
+
+# 自己电脑上的路径
+tools/local.env
+
+# 杂项
+.public-export
+__pycache__/
